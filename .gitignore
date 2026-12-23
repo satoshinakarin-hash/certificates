@@ -26,6 +26,14 @@ dist/
 .idea
 .envrc
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
 # Packages files
 0x889B19391F774443-Certify.key
 gha-creds-*.json
