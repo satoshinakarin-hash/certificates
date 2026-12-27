@@ -152,5 +152,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T02:24:32Z"
+  "updated_at": "2026-12-27T02:27:12Z",
+  "onchain": {
+    "status": "deployed",
+    "contract": "SovereignRightsCore",
+    "chain_id": 11155111,
+    "contract_address": "0xที่อยู่สัญญาของคุณ",
+    "tx_hash": "0xTxHash",
+    "anchored_at": "2026-12-27T02:27:12Z"
+  }
 }
