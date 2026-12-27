@@ -1,2 +1,2 @@
 393e66e15d71daaefeb5327564c9a609b448b5f66b1e6d4c0162493769c3b5bd  root.crt
-b7df06bcc57eba899b1425b96ef4de8d284d96e39e7a782ae8a4eb97a5475984  .well-known/sovereign.json
+b393f64ae61054832a9591adaba6120aa9e65a7ebcf34447a0950fd6a112f40c  .well-known/sovereign.json
