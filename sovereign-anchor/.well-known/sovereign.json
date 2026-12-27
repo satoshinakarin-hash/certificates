@@ -11,7 +11,150 @@
     "X.509v3",
     "ERC-3643",
     "ERC-7943",
-    "ERC-1643"
+    "ERC-1400",
+    "ERC-1404",
+    "ERC-1410",
+    "ERC-1594",
+    "ERC-1643",
+    "ERC-1644",
+    "ERC-4626",
+    "ERC-734",
+    "ERC-735",
+    "ERC-1056",
+    "ERC-173",
+    "ERC-5192",
+    "ERC-5484",
+    "ERC-4907",
+    "ERC-2981",
+    "ERC-1271",
+    "ERC-2612",
+    "ERC-4361",
+    "ERC-6551",
+    "ERC-721",
+    "ERC-1155"
   ],
-  "updated_at": "2026-12-27T01:49:00Z"
+  "erc_matrix": {
+    "1. Compliance, RWA & Permissioned Tokens": [
+      {
+        "id": "ERC-3643",
+        "url": "https://eips.ethereum.org/EIPS/eip-3643",
+        "purpose": "KYC/AML & IdentityRegistry ก่อนโอน RWA"
+      },
+      {
+        "id": "ERC-7943",
+        "url": "https://eips.ethereum.org/EIPS/eip-7943",
+        "purpose": "อินเทอร์เฟซกลาง canTransfer/freeze/forcedTransfer"
+      },
+      {
+        "id": "ERC-1400",
+        "url": "https://eips.ethereum.org/EIPS/eip-1400",
+        "purpose": "รวมชั้นสิทธิ์หลักทรัพย์ (1410+1594+1643+1644)"
+      },
+      {
+        "id": "ERC-1404",
+        "url": "https://eips.ethereum.org/EIPS/eip-1404",
+        "purpose": "รหัสเหตุผลเมื่อถูกจำกัดการโอน"
+      },
+      {
+        "id": "ERC-1410",
+        "url": "https://eips.ethereum.org/EIPS/eip-1410",
+        "purpose": "แบ่งยอดสิทธิ์เป็น Partitions/Tranches"
+      },
+      {
+        "id": "ERC-1594",
+        "url": "https://eips.ethereum.org/EIPS/eip-1594",
+        "purpose": "ตรวจสิทธิ์โอนและออก/ไถ่ถอนหลักทรัพย์"
+      },
+      {
+        "id": "ERC-1643",
+        "url": "https://eips.ethereum.org/EIPS/eip-1643",
+        "purpose": "ผูกเอกสารกฎหมายและ documentHash"
+      },
+      {
+        "id": "ERC-1644",
+        "url": "https://eips.ethereum.org/EIPS/eip-1644",
+        "purpose": "ผู้ดูแลบังคับโอน/ไถ่ถอน (Controller)"
+      },
+      {
+        "id": "ERC-4626",
+        "url": "https://eips.ethereum.org/EIPS/eip-4626",
+        "purpose": "สิทธิ์ส่วนแบ่งผลตอบแทน Tokenized Vault"
+      }
+    ],
+    "2. Identity, Roles & Access Control": [
+      {
+        "id": "ERC-734",
+        "url": "https://eips.ethereum.org/EIPS/eip-734",
+        "purpose": "KeyManager แยกสิทธิ์คีย์ 4 ระดับ"
+      },
+      {
+        "id": "ERC-735",
+        "url": "https://eips.ethereum.org/EIPS/eip-735",
+        "purpose": "ใบรับรองสิทธิ์ (Claim) ผูกกับตัวตนบนเชน"
+      },
+      {
+        "id": "ERC-1056",
+        "url": "https://eips.ethereum.org/EIPS/eip-1056",
+        "purpose": "DID Registry มอบอำนาจชั่วคราว"
+      },
+      {
+        "id": "ERC-173",
+        "url": "https://eips.ethereum.org/EIPS/eip-173",
+        "purpose": "สิทธิ์เจ้าของสัญญา (Ownership)"
+      },
+      {
+        "id": "ERC-5192",
+        "url": "https://eips.ethereum.org/EIPS/eip-5192",
+        "purpose": "Soulbound Token (SBT) ห้ามโอน"
+      },
+      {
+        "id": "ERC-5484",
+        "url": "https://eips.ethereum.org/EIPS/eip-5484",
+        "purpose": "SBT กำหนดสิทธิ์การเผาทำลาย (BurnAuth)"
+      }
+    ],
+    "3. Usage, Rental, Royalty & Auth": [
+      {
+        "id": "ERC-4907",
+        "url": "https://eips.ethereum.org/EIPS/eip-4907",
+        "purpose": "แยกเจ้าของกับผู้เช่าชั่วคราว (expires)"
+      },
+      {
+        "id": "ERC-2981",
+        "url": "https://eips.ethereum.org/EIPS/eip-2981",
+        "purpose": "สิทธิ์ค่าลิขสิทธิ์ (Royalty) ตอนขายต่อ"
+      },
+      {
+        "id": "ERC-1271",
+        "url": "https://eips.ethereum.org/EIPS/eip-1271",
+        "purpose": "ตรวจลายเซ็น Smart Account/Multisig"
+      },
+      {
+        "id": "ERC-2612",
+        "url": "https://eips.ethereum.org/EIPS/eip-2612",
+        "purpose": "permit() อนุญาตสิทธิ์ด้วยลายเซ็นออฟเชน"
+      },
+      {
+        "id": "ERC-4361",
+        "url": "https://eips.ethereum.org/EIPS/eip-4361",
+        "purpose": "Sign-In with Ethereum (SIWE)"
+      },
+      {
+        "id": "ERC-6551",
+        "url": "https://eips.ethereum.org/EIPS/eip-6551",
+        "purpose": "Token Bound Account (NFT เป็นกระเป๋า)"
+      },
+      {
+        "id": "ERC-721",
+        "url": "https://eips.ethereum.org/EIPS/eip-721",
+        "purpose": "สิทธิ์ความเป็นเจ้าของสินทรัพย์เฉพาะชิ้น"
+      },
+      {
+        "id": "ERC-1155",
+        "url": "https://eips.ethereum.org/EIPS/eip-1155",
+        "purpose": "สิทธิ์ถือครอง Multi-Token ในสัญญาเดียว"
+      }
+    ]
+  },
+  "updated_at": "2026-12-27T02:17:41Z"
 }
