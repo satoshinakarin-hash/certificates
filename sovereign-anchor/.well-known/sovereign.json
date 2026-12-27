@@ -1,0 +1,17 @@
+{
+  "version": "sov1",
+  "pki": "sovereign-pki-v2",
+  "root_sha256": "DD:7D:82:A3:DE:0F:DD:9B:13:89:B7:34:C1:53:D3:D4:9E:78:31:2E:BD:8F:39:FA:FF:BA:46:E1:C4:23:B4:1C",
+  "domains": [
+    "Nakarin369.com",
+    "amuletx1618.com"
+  ],
+  "repository": "https://github.com/satoshinakarin-hash/certificates",
+  "standards": [
+    "X.509v3",
+    "ERC-3643",
+    "ERC-7943",
+    "ERC-1643"
+  ],
+  "updated_at": "2026-12-27T01:49:00Z"
+}
